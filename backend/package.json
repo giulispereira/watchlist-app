@@ -1,9 +1,10 @@
 {
   "name": "watchlist-app",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Back-end do Pontinho",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
@@ -13,6 +14,7 @@
   "dependencies": {
     "@google/genai": "^3.6.1",
     "@neondatabase/serverless": "^1.2.1",
+    "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0"
